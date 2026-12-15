@@ -23,3 +23,14 @@ IoT, embedded systems, Flutter, Firebase.
 ## Acknowledgements
 
 Thanks to the FabLab team for the training.
+
+## What is in this repository
+
+| Folder | Content |
+|---|---|
+| `app/` | Flutter dashboard reading live values from Firebase |
+| `hardware/classroom_node/` | ESP32 sketch: two PIR sensors, DHT22, people count, sends to Firebase |
+| `docs/`, `firebase/` | Data flow and Firebase setup |
+| `ml/` | Comfort model (still to do) |
+
+This is early code: the app has a basic screen test, and the full system has not been validated in a classroom. The entries and exits log is still to do.
