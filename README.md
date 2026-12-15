@@ -1,8 +1,8 @@
 # Smart Classroom
 
-A system to monitor how a classroom is used and how comfortable it is. Designed during a one-month training at FabLab Cité Khadhra (Association Jeunes Science). The university has validated the concept; building it is the next step.
+A system to monitor how a classroom is used and how comfortable it is. Internship project at FabLab Solidaire - Jeunes Science de Tunisie. The university has validated the concept.
 
-> **Status: concept.** Nothing has been built or tested yet. A prototype will be shared once it is working.
+> **Status: early version.** The first code for the dashboard and the ESP32 is here. The full system has not been tested in a classroom, and the comfort model and the entries and exits log are still to do.
 
 ## Design
 
@@ -10,7 +10,7 @@ A system to monitor how a classroom is used and how comfortable it is. Designed 
 - **Climate:** a sensor measures temperature and humidity.
 - **Backend:** Firebase stores the data and keeps the app in sync.
 - **Comfort model (planned):** combines the number of people, the temperature and the humidity into a comfort level, and suggests actions such as opening a window or turning on the AC.
-- **Dashboard:** a Flutter app shows the room's occupancy, conditions and comfort, with a log of entries and exits.
+- **Dashboard:** a Flutter app shows the number of people, the temperature and the humidity. The comfort level and a log of entries and exits are planned.
 
 ## Takeaway
 
@@ -22,7 +22,7 @@ IoT, embedded systems, Flutter, Firebase.
 
 ## Acknowledgements
 
-Thanks to the FabLab team for the training.
+Thanks to the FabLab Solidaire team for the internship.
 
 ## What is in this repository
 
@@ -33,4 +33,4 @@ Thanks to the FabLab team for the training.
 | `docs/`, `firebase/` | Data flow and Firebase setup |
 | `ml/` | Comfort model (still to do) |
 
-This is early code: the app has a basic screen test, and the full system has not been validated in a classroom. The entries and exits log is still to do.
+The app has a basic screen test.
